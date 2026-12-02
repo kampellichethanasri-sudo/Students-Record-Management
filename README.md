@@ -1,18 +1,18 @@
-File Management System Using Java Collection Framework
+Student Record Management System Using Java Collection Framework
 
 1. Project Overview
 
-The File Management System is a simple Java-based application developed using the Java Collection Framework. It helps users manage file details such as File ID, File Name, File Type, and File Size.
+The Student Record Management System is a Java-based application developed using the Java Collection Framework. It helps users manage student details such as Student ID, Student Name, Age, Department, and Marks.
 
-The application allows users to add, view, search, update, and delete file records easily.
+The system allows users to add, view, search, update, and delete student records easily.
 
 2. Objectives
 
 - To understand the Java Collection Framework.
-- To store and manage file details efficiently.
-- To use ArrayList for storing file objects.
+- To store and manage student records efficiently.
+- To use ArrayList for storing student objects.
 - To perform CRUD operations.
-- To improve basic Java programming skills.
+- To develop basic programming and problem-solving skills.
 
 3. Technologies Used
 
@@ -23,75 +23,75 @@ The application allows users to add, view, search, update, and delete file recor
 
 4. Features
 
-1. Add File – Add new file details.
-2. View Files – Display all stored files.
-3. Search File – Find a file using its ID.
-4. Update File – Modify existing file information.
-5. Delete File – Remove a file record.
+1. Add Student – Add new student details.
+2. View Students – Display all student records.
+3. Search Student – Find a student using Student ID.
+4. Update Student – Modify existing student details.
+5. Delete Student – Remove a student record.
 6. Exit – Close the application.
 
 5. Java Concepts Used
 
 - Classes and Objects
 - Constructors
-- Encapsulation
 - ArrayList
-- Loops and Conditional Statements
+- Java Collection Framework
 - Scanner Class
+- Loops and Conditional Statements
 - CRUD Operations
 
 6. Project Structure
 
-FileManagementSystem/
+StudentRecordManagementSystem/
 │
-├── FileManagementSystem.java
+├── StudentRecordManagementSystem.java
 └── README.md
 
 7. How to Run the Project
 
-Step 1: Install Java JDK.
+Step 1: Install Java JDK on your computer.
 
-Step 2: Open the project in VS Code or any Java IDE.
+Step 2: Open the project in VS Code, Eclipse, or IntelliJ IDEA.
 
 Step 3: Open the terminal.
 
-Step 4: Compile the program.
+Step 4: Compile the Java program.
 
-javac FileManagementSystem.java
+javac StudentRecordManagementSystem.java
 
 Step 5: Run the program.
 
-java FileManagementSystem
+java StudentRecordManagementSystem
 
 8. Sample Output
 
-===== FILE MANAGEMENT SYSTEM =====
+===== STUDENT RECORD MANAGEMENT SYSTEM =====
 
-1. Add File
-2. View Files
-3. Search File
-4. Update File
-5. Delete File
+1. Add Student
+2. View Students
+3. Search Student
+4. Update Student
+5. Delete Student
 6. Exit
 
 Enter your choice: 1
 
-Enter File ID: 101
-Enter File Name: Project
-Enter File Type: PDF
-Enter File Size: 2.5
+Enter Student ID: 101
+Enter Student Name: Rahul
+Enter Age: 20
+Enter Department: CSE
+Enter Marks: 85
 
-File added successfully!
-
+Student added successfully!
 
 9. Advantages
 
-- Easy to use.
-- Simple and beginner-friendly.
-- Uses dynamic storage through ArrayList.
-- Supports efficient file record management.
-- No external database is required.
+- Easy to use and understand.
+- Stores multiple student records.
+- Uses ArrayList for dynamic data storage.
+- Supports adding, searching, updating, and deleting records.
+- Does not require an external database.
 
 10. Conclusion
 
-The File Management System demonstrates how the Java Collection Framework can be used to store and manage data. By using ArrayList, the application performs basic file management operations efficiently and helps beginners understand object-oriented programming and collection concepts.
+The Student Record Management System demonstrates the practical use of the Java Collection Framework. By using ArrayList, student information can be stored and managed efficiently. This project helps beginners understand Java programming, object-oriented concepts, and collection operations.
